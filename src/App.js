@@ -1,23 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Image from "./Image";
+import "./App.css";
+import ScoobyDoo from "./Scooby.webp";
+import Daphne from "./Daphne.webp";
+import Shaggy from "./Shaggy.jpg";
+import ScrappyDoo from "./ScrappyDoo.jpeg";
+import Background from "./SDFlowers.png";
 
 function App() {
+  const cartoon = [
+    { id: 1, name: "Scooby Doo", image: ScoobyDoo },
+    { id: 2, name: "Shaggy", image: Shaggy },
+    { id: 3, name: "Daphne", image: Daphne },
+    { id: 4, name: "Scrappy Doo", image: ScrappyDoo },
+  ];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ backgroundImage: `url(${Background})` }}>
+      <h1>Scooby Doo Cartoon Characters</h1>
+      {cartoon.map((char) => (
+        <Image key={char.id} source={char.image} width="200" height="300" />
+      ))}
     </div>
   );
 }

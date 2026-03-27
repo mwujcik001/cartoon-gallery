@@ -21,7 +21,7 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: rgb(179, 58, 58);
 }
 
 .App-link {
@@ -35,4 +35,16 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+h1 {
+  color: rgb(213, 99, 12);
+  background-color: white;
+}
+
+div {
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
 }
